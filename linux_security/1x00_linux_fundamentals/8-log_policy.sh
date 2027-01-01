@@ -1,5 +1,5 @@
 #!/bin/bash
-chown root:"$2" "$1"
+chown root:$2 "$1"
 chmod 2750 "$1"
 
 cat > /etc/logrotate.d/app <<EOF
